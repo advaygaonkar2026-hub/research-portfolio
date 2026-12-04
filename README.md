@@ -32,7 +32,7 @@ o Presented findings and discussed potential solutions to reduce environmental h
 Research work in collaboration with neuro scientist | May 2026
 I researched neurodegenerative diseases such as Alzheimer&#39;s disease and created a research
 paper and presentation on the topic. Additionally, I had a 45-minute interview about biomarkers
-with Dr. Lutz, a neurologist at Duke University, where I learned about the past, present, and future
+with a neurologist at Duke University, where I learned about the past, present, and future
 of research and prevention related to neurodegenerative diseases
 
 CERTIFICATIONS:
